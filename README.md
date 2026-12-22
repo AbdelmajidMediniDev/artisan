@@ -4,6 +4,26 @@
 
 ---
 
+## Captures d'écran
+
+![Page d'accueil Artisan.tn (FR)](docs/screenshots/01_home_fr.jpg)
+
+| | |
+| :---: | :---: |
+| ![Pied de page Médina](docs/screenshots/02_footer_medina.jpg) | ![Catalogue et filtres](docs/screenshots/03_catalog.jpg) |
+| **Bannière vendeur, newsletter & footer Médina SVG** | **Catalogue multi-filtres (Promotions, catégories, prix, note)** |
+| ![Promotions actives](docs/screenshots/04_promotions.jpg) | ![Fiche produit](docs/screenshots/05_product_detail.jpg) |
+| **Vue Promotions synchronisée avec compteurs dynamiques** | **Fiche produit détaillée & vitrine atelier** |
+| ![Version Arabe RTL](docs/screenshots/06_home_ar_rtl.jpg) | ![Journal patrimoine](docs/screenshots/07_blog.jpg) |
+| **Interface multilingue Arabe RTL (`/ar`)** | **Journal du Patrimoine Tunisien (`/blog`)** |
+| ![Conseiller IA boutique](docs/screenshots/08_ai_storefront.jpg) | ![Espace vendeur](docs/screenshots/09_seller_dashboard.jpg) |
+| **Agent IA Conseiller Shopping & Support 24/7** | **Tableau de bord Artisan / Vendeur (`/seller/dashboard`)** |
+
+![Tableau de bord Administrateur & Copilote IA](docs/screenshots/10_admin_dashboard.jpg)
+*Tableau de bord Administrateur (`/admin/dashboard`) avec graphiques de ventes et Copilote IA Marketing & Prospection.*
+
+---
+
 ## Aperçu des fonctionnalités
 
 - **Boutique multilingue (FR / AR RTL / EN)** :
