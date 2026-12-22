@@ -1,0 +1,6 @@
+{
+  "name": "Artisan.tn",
+  "description": "Marketplace multi-vendeurs dédiée à l'artisanat tunisien fait main — poterie, bijoux, tapis berbères, décoration et textiles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

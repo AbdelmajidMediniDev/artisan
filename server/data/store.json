@@ -1,0 +1,1109 @@
+{
+  "users": [
+    {
+      "id": "usr-cust-1",
+      "name": "Abdelmajid Medini",
+      "email": "client@artisan.tn",
+      "passwordHash": "$2b$10$APO1B3rsOUpwpDxuczlm3euGVPLUfRKVVtSJDjbBadoyjq3eUUV4S",
+      "role": "customer",
+      "phone": "+216 98 765 432",
+      "address": "Av. Habib Bourguiba, Imm. Jasmine",
+      "city": "Tunis",
+      "postalCode": "1000",
+      "active": true,
+      "createdAt": "2026-07-12T10:00:00.000Z"
+    },
+    {
+      "id": "usr-cust-2",
+      "name": "Salma Ben Ammar",
+      "email": "salma.ammar@gmail.com",
+      "passwordHash": "$2b$10$APO1B3rsOUpwpDxuczlm3euGVPLUfRKVVtSJDjbBadoyjq3eUUV4S",
+      "role": "customer",
+      "phone": "+216 54 321 987",
+      "address": "Rue de la Kasbah, 14",
+      "city": "Sousse",
+      "postalCode": "4000",
+      "active": true,
+      "createdAt": "2026-08-19T14:20:00.000Z"
+    },
+    {
+      "id": "usr-cust-3",
+      "name": "Yassine Trabelsi",
+      "email": "yassine.trabelsi@gmail.com",
+      "passwordHash": "$2b$10$APO1B3rsOUpwpDxuczlm3euGVPLUfRKVVtSJDjbBadoyjq3eUUV4S",
+      "role": "customer",
+      "phone": "+216 22 441 889",
+      "address": "Avenue Majida Boulila",
+      "city": "Sfax",
+      "postalCode": "3000",
+      "active": true,
+      "createdAt": "2026-09-05T09:15:00.000Z"
+    },
+    {
+      "id": "usr-sell-1",
+      "name": "Khadija Gharbi",
+      "email": "vendeur@artisan.tn",
+      "passwordHash": "$2b$10$APO1B3rsOUpwpDxuczlm3euGVPLUfRKVVtSJDjbBadoyjq3eUUV4S",
+      "role": "seller",
+      "phone": "+216 72 285 410",
+      "address": "Rue des Potiers, Nabeul",
+      "city": "Nabeul",
+      "postalCode": "8000",
+      "active": true,
+      "artisanId": "art-1",
+      "createdAt": "2026-06-01T08:00:00.000Z"
+    },
+    {
+      "id": "usr-sell-2",
+      "name": "Hedi Jaziri",
+      "email": "hedi.jaziri@artisan.tn",
+      "passwordHash": "$2b$10$APO1B3rsOUpwpDxuczlm3euGVPLUfRKVVtSJDjbBadoyjq3eUUV4S",
+      "role": "seller",
+      "phone": "+216 77 230 112",
+      "address": "Médina de Kairouan",
+      "city": "Kairouan",
+      "postalCode": "3100",
+      "active": true,
+      "artisanId": "art-2",
+      "createdAt": "2026-06-15T08:00:00.000Z"
+    },
+    {
+      "id": "usr-sell-3",
+      "name": "Amira Belhadj",
+      "email": "amira.belhadj@artisan.tn",
+      "passwordHash": "$2b$10$APO1B3rsOUpwpDxuczlm3euGVPLUfRKVVtSJDjbBadoyjq3eUUV4S",
+      "role": "seller",
+      "phone": "+216 75 650 321",
+      "address": "Souk Houmt Souk, Djerba",
+      "city": "Djerba",
+      "postalCode": "4180",
+      "active": true,
+      "artisanId": "art-3",
+      "createdAt": "2026-07-01T08:00:00.000Z"
+    },
+    {
+      "id": "usr-sell-4",
+      "name": "Moncef Zouari",
+      "email": "moncef.zouari@artisan.tn",
+      "passwordHash": "$2b$10$APO1B3rsOUpwpDxuczlm3euGVPLUfRKVVtSJDjbBadoyjq3eUUV4S",
+      "role": "seller",
+      "phone": "+216 71 740 882",
+      "address": "Rue du Souk El Berka, Tunis",
+      "city": "Tunis",
+      "postalCode": "1008",
+      "active": true,
+      "artisanId": "art-4",
+      "createdAt": "2026-07-20T08:00:00.000Z"
+    },
+    {
+      "id": "usr-sell-5",
+      "name": "Nourhane Mejri",
+      "email": "nourhane.mejri@artisan.tn",
+      "passwordHash": "$2b$10$APO1B3rsOUpwpDxuczlm3euGVPLUfRKVVtSJDjbBadoyjq3eUUV4S",
+      "role": "seller",
+      "phone": "+216 29 512 400",
+      "address": "Oasis de Chenini, Gabès",
+      "city": "Gabès",
+      "postalCode": "6000",
+      "active": true,
+      "artisanId": "art-5",
+      "createdAt": "2026-11-18T11:30:00.000Z"
+    },
+    {
+      "id": "usr-admin-1",
+      "name": "Administrateur Artisan.tn",
+      "email": "admin@artisan.tn",
+      "passwordHash": "$2b$10$APO1B3rsOUpwpDxuczlm3euGVPLUfRKVVtSJDjbBadoyjq3eUUV4S",
+      "role": "admin",
+      "phone": "+216 71 100 200",
+      "address": "Les Berges du Lac, Tunis",
+      "city": "Tunis",
+      "postalCode": "1053",
+      "active": true,
+      "createdAt": "2026-05-01T08:00:00.000Z"
+    }
+  ],
+  "artisans": [
+    {
+      "id": "art-1",
+      "userId": "usr-sell-1",
+      "shopName": "Atelier Poterie Nabeul",
+      "ownerName": "Khadija Gharbi",
+      "city": "Nabeul",
+      "region": "Cap Bon",
+      "specialty": "Poterie & Céramique émaillée",
+      "bio": "Maître potière depuis trois générations à Nabeul, Khadija façonne et peint à la main des vases, plats et bols inspirés du patrimoine bleu et blanc tunisien.",
+      "avatar": "/src/assets/images/banner_artisan_potter_1796151329976.jpg",
+      "banner": "/src/assets/images/hero_tunisian_artisan_1796151327549.jpg",
+      "rating": 4.9,
+      "reviewCount": 245,
+      "verified": true,
+      "status": "approved",
+      "commissionRate": 12,
+      "phone": "+216 72 285 410",
+      "joinedAt": "2026-06-01"
+    },
+    {
+      "id": "art-2",
+      "userId": "usr-sell-2",
+      "shopName": "Tissage Berbère Kairouan",
+      "ownerName": "Hedi Jaziri",
+      "city": "Kairouan",
+      "region": "Centre",
+      "specialty": "Tapis Mergoum & Kilims",
+      "bio": "Coopérative familiale perpétuant le tissage traditionnel sur métier vertical avec de la pure laine teinte aux pigments naturels.",
+      "avatar": "/src/assets/images/product_berber_rug_1796151329269.jpg",
+      "banner": "/src/assets/images/hero_tunisian_artisan_1796151327549.jpg",
+      "rating": 4.8,
+      "reviewCount": 164,
+      "verified": true,
+      "status": "approved",
+      "commissionRate": 12,
+      "phone": "+216 77 230 112",
+      "joinedAt": "2026-06-15"
+    },
+    {
+      "id": "art-3",
+      "userId": "usr-sell-3",
+      "shopName": "Vannerie & Couffa Djerba",
+      "ownerName": "Amira Belhadj",
+      "city": "Djerba",
+      "region": "Sud-Est",
+      "specialty": "Vannerie en feuille de palmier",
+      "bio": "Création artisanale de couffas, paniers tressés, sets de table et luminaires en fibres de palmier dattier récoltées durablement.",
+      "avatar": "/src/assets/images/product_woven_basket_1796151328616.jpg",
+      "banner": "/src/assets/images/hero_tunisian_artisan_1796151327549.jpg",
+      "rating": 4.7,
+      "reviewCount": 138,
+      "verified": true,
+      "status": "approved",
+      "commissionRate": 10,
+      "phone": "+216 75 650 321",
+      "joinedAt": "2026-07-01"
+    },
+    {
+      "id": "art-4",
+      "userId": "usr-sell-4",
+      "shopName": "Orfèvrerie El Berka",
+      "ownerName": "Moncef Zouari",
+      "city": "Tunis",
+      "region": "Médina de Tunis",
+      "specialty": "Bijoux en argent filigrané",
+      "bio": "Joaillerie traditionnelle tunisienne travaillant l’argent 925 en filigrane fin, ornée de corail et de turquoise naturelle.",
+      "avatar": "/src/assets/images/product_silver_jewelry_1796151329593.jpg",
+      "banner": "/src/assets/images/hero_tunisian_artisan_1796151327549.jpg",
+      "rating": 4.9,
+      "reviewCount": 192,
+      "verified": true,
+      "status": "approved",
+      "commissionRate": 15,
+      "phone": "+216 71 740 882",
+      "joinedAt": "2026-07-20"
+    },
+    {
+      "id": "art-5",
+      "userId": "usr-sell-5",
+      "shopName": "Trésors de Gabès",
+      "ownerName": "Nourhane Mejri",
+      "city": "Gabès",
+      "region": "Sud",
+      "specialty": "Textiles & Couffas brodés",
+      "bio": "Jeune atelier féminin valorisant les tissages de l’oasis et les coussins berbères tissés main.",
+      "avatar": "/src/assets/images/product_woven_basket_1796151328616.jpg",
+      "banner": "/src/assets/images/hero_tunisian_artisan_1796151327549.jpg",
+      "rating": 4.6,
+      "reviewCount": 28,
+      "verified": false,
+      "status": "pending",
+      "commissionRate": 12,
+      "phone": "+216 29 512 400",
+      "joinedAt": "2026-11-18"
+    }
+  ],
+  "categories": [
+    {
+      "id": "cat-1",
+      "name": "Poterie",
+      "slug": "poterie",
+      "description": "Terre cuite et poterie artisanale de Sejnane et Nabeul",
+      "image": "/src/assets/images/banner_artisan_potter_1796151329976.jpg"
+    },
+    {
+      "id": "cat-2",
+      "name": "Bijoux",
+      "slug": "bijoux",
+      "description": "Bijoux berbères et filigrane d’argent de la Médina",
+      "image": "/src/assets/images/product_silver_jewelry_1796151329593.jpg"
+    },
+    {
+      "id": "cat-3",
+      "name": "Tapis",
+      "slug": "tapis",
+      "description": "Kilims, mergoums et tapis noués à la main de Kairouan",
+      "image": "/src/assets/images/product_berber_rug_1796151329269.jpg"
+    },
+    {
+      "id": "cat-4",
+      "name": "Décoration",
+      "slug": "decoration",
+      "description": "Luminaires, vases et objets décoratifs authentiques",
+      "image": "/src/assets/images/hero_tunisian_artisan_1796151327549.jpg"
+    },
+    {
+      "id": "cat-5",
+      "name": "Textiles",
+      "slug": "textiles",
+      "description": "Foutas tissées, coussins berbères et jetés de canapé",
+      "image": "/src/assets/images/product_berber_rug_1796151329269.jpg"
+    },
+    {
+      "id": "cat-6",
+      "name": "Céramique",
+      "slug": "ceramique",
+      "description": "Assiettes, bols et services peints à la main à Nabeul",
+      "image": "/src/assets/images/product_blue_vase_1796151328222.jpg"
+    },
+    {
+      "id": "cat-7",
+      "name": "Accessoires",
+      "slug": "accessoires",
+      "description": "Couffas en palmier, sacs en cuir et chapeaux tressés",
+      "image": "/src/assets/images/product_woven_basket_1796151328616.jpg"
+    },
+    {
+      "id": "cat-8",
+      "name": "Artisanat divers",
+      "slug": "artisanat-divers",
+      "description": "Coffrets en bois d’olivier, cuivre martelé et encens",
+      "image": "/src/assets/images/banner_artisan_potter_1796151329976.jpg"
+    }
+  ],
+  "products": [
+    {
+      "id": "prod-1",
+      "name": "Vase berbère bleu",
+      "slug": "vase-berbere-bleu",
+      "category": "Poterie",
+      "categorySlug": "poterie",
+      "price": 65,
+      "originalPrice": 78,
+      "stock": 11,
+      "rating": 4.8,
+      "reviewCount": 120,
+      "description": "Magnifique vase artisanal fait main par un artisan tunisien à Nabeul, avec des motifs berbères et floraux peints au pinceau fin en bleu cobalt et émaillés au four traditionnel.",
+      "materials": [
+        "Argile blanche de Nabeul",
+        "Émail sans plomb",
+        "Pigments minéraux"
+      ],
+      "dimensions": "Hauteur 28 cm · Diamètre 16 cm",
+      "origin": "Nabeul, Tunisie",
+      "images": [
+        "/src/assets/images/product_blue_vase_1796151328222.jpg",
+        "/src/assets/images/hero_tunisian_artisan_1796151327549.jpg",
+        "/src/assets/images/banner_artisan_potter_1796151329976.jpg"
+      ],
+      "artisanId": "art-1",
+      "artisanName": "Atelier Poterie Nabeul",
+      "featured": true,
+      "isPromo": true,
+      "approved": true,
+      "createdAt": "2026-10-12T10:00:00.000Z",
+      "reviews": [
+        {
+          "id": "rev-1",
+          "userId": "usr-cust-1",
+          "userName": "Abdelmajid Medini",
+          "rating": 5,
+          "comment": "Travail d’une finesse exceptionnelle. L’emballage était très soigné et la livraison rapide.",
+          "createdAt": "2026-11-12"
+        },
+        {
+          "id": "rev-2",
+          "userId": "usr-cust-2",
+          "userName": "Salma Ben Ammar",
+          "rating": 5,
+          "comment": "Les couleurs bleu cobalt sont éclatantes dans notre salon !",
+          "createdAt": "2026-11-04"
+        }
+      ]
+    },
+    {
+      "id": "prod-2",
+      "name": "Panier traditionnel Couffa",
+      "slug": "panier-traditionnel-couffa",
+      "category": "Accessoires",
+      "categorySlug": "accessoires",
+      "price": 35,
+      "stock": 19,
+      "rating": 4.7,
+      "reviewCount": 98,
+      "description": "Panier couffa tressé à la main en feuilles de palmier séchées au soleil, doté d’anses tressées renforcées et d’un pompon en cuir véritable.",
+      "materials": [
+        "Feuilles de palmier naturel",
+        "Cuir tanné végétal"
+      ],
+      "dimensions": "42 cm × 30 cm × 20 cm",
+      "origin": "Djerba, Tunisie",
+      "images": [
+        "/src/assets/images/product_woven_basket_1796151328616.jpg",
+        "/src/assets/images/hero_tunisian_artisan_1796151327549.jpg"
+      ],
+      "artisanId": "art-3",
+      "artisanName": "Vannerie & Couffa Djerba",
+      "featured": true,
+      "approved": true,
+      "createdAt": "2026-10-18T10:00:00.000Z",
+      "reviews": [
+        {
+          "id": "rev-3",
+          "userId": "usr-cust-2",
+          "userName": "Salma Ben Ammar",
+          "rating": 5,
+          "comment": "Solide, léger et très élégant pour le marché ou la plage.",
+          "createdAt": "2026-11-10"
+        }
+      ]
+    },
+    {
+      "id": "prod-3",
+      "name": "Tapis berbère tunisien",
+      "slug": "tapis-berbere-tunisien",
+      "category": "Tapis",
+      "categorySlug": "tapis",
+      "price": 120,
+      "originalPrice": 145,
+      "stock": 6,
+      "rating": 4.8,
+      "reviewCount": 75,
+      "description": "Tapis kilim tissé à la main à Kairouan selon des motifs géométriques ancestraux aux teintes bordeaux, terre cuite et ivoire avec franges en coton naturel.",
+      "materials": [
+        "100% Laine naturelle",
+        "Teintures végétales (garance, henné)"
+      ],
+      "dimensions": "160 cm × 110 cm",
+      "origin": "Kairouan, Tunisie",
+      "images": [
+        "/src/assets/images/product_berber_rug_1796151329269.jpg",
+        "/src/assets/images/hero_tunisian_artisan_1796151327549.jpg"
+      ],
+      "artisanId": "art-2",
+      "artisanName": "Tissage Berbère Kairouan",
+      "featured": true,
+      "isPromo": true,
+      "approved": true,
+      "createdAt": "2026-10-20T10:00:00.000Z",
+      "reviews": [
+        {
+          "id": "rev-4",
+          "userId": "usr-cust-3",
+          "userName": "Yassine Trabelsi",
+          "rating": 5,
+          "comment": "Qualité irréprochable, la laine est douce et les motifs sont authentiques.",
+          "createdAt": "2026-11-08"
+        }
+      ]
+    },
+    {
+      "id": "prod-4",
+      "name": "Boucles d'oreilles artisanales",
+      "slug": "boucles-oreilles-artisanales",
+      "category": "Bijoux",
+      "categorySlug": "bijoux",
+      "price": 65,
+      "stock": 9,
+      "rating": 4.9,
+      "reviewCount": 112,
+      "description": "Boucles d’oreilles pendantes ciselées en argent 925 selon la technique du filigrane de la Médina de Tunis, serties d’une touche de turquoise naturelle.",
+      "materials": [
+        "Argent massif 925",
+        "Turquoise naturelle"
+      ],
+      "dimensions": "Longueur 5,5 cm · Poids 9 g",
+      "origin": "Médina de Tunis",
+      "images": [
+        "/src/assets/images/product_silver_jewelry_1796151329593.jpg"
+      ],
+      "artisanId": "art-4",
+      "artisanName": "Orfèvrerie El Berka",
+      "featured": true,
+      "approved": true,
+      "createdAt": "2026-10-25T10:00:00.000Z",
+      "reviews": [
+        {
+          "id": "rev-5",
+          "userId": "usr-cust-1",
+          "userName": "Abdelmajid Medini",
+          "rating": 5,
+          "comment": "Offertes en cadeau, la finesse du filigrane a émerveillé tout le monde.",
+          "createdAt": "2026-11-15"
+        }
+      ]
+    },
+    {
+      "id": "prod-5",
+      "name": "Bol en céramique décoré",
+      "slug": "bol-ceramique-decore",
+      "category": "Céramique",
+      "categorySlug": "ceramique",
+      "price": 40,
+      "stock": 25,
+      "rating": 4.8,
+      "reviewCount": 71,
+      "description": "Bol de service en céramique émaillée peint à la main à Nabeul. Parfait pour présenter olives, salades ou fruits secs sur une table conviviale.",
+      "materials": [
+        "Céramique émaillée alimentaire",
+        "Pigment cobalt"
+      ],
+      "dimensions": "Diamètre 22 cm · Hauteur 9 cm",
+      "origin": "Nabeul, Tunisie",
+      "images": [
+        "/src/assets/images/product_blue_vase_1796151328222.jpg",
+        "/src/assets/images/banner_artisan_potter_1796151329976.jpg"
+      ],
+      "artisanId": "art-1",
+      "artisanName": "Atelier Poterie Nabeul",
+      "featured": true,
+      "approved": true,
+      "createdAt": "2026-10-28T10:00:00.000Z",
+      "reviews": []
+    },
+    {
+      "id": "prod-6",
+      "name": "Coussin tissé main",
+      "slug": "coussin-tisse-main",
+      "category": "Textiles",
+      "categorySlug": "textiles",
+      "price": 55,
+      "originalPrice": 68,
+      "stock": 18,
+      "rating": 4.7,
+      "reviewCount": 55,
+      "description": "Housse de coussin tissée sur métier traditionnel en coton et laine de Kairouan, ornée de losanges bordeaux et bruns.",
+      "materials": [
+        "Coton peigné",
+        "Laine de Kairouan"
+      ],
+      "dimensions": "45 cm × 45 cm",
+      "origin": "Kairouan, Tunisie",
+      "images": [
+        "/src/assets/images/product_berber_rug_1796151329269.jpg"
+      ],
+      "artisanId": "art-2",
+      "artisanName": "Tissage Berbère Kairouan",
+      "featured": true,
+      "isPromo": true,
+      "approved": true,
+      "createdAt": "2026-11-01T10:00:00.000Z",
+      "reviews": []
+    },
+    {
+      "id": "prod-7",
+      "name": "Assiette décorative Nabeul",
+      "slug": "assiette-decorative-nabeul",
+      "category": "Céramique",
+      "categorySlug": "ceramique",
+      "price": 55,
+      "stock": 16,
+      "rating": 4.9,
+      "reviewCount": 84,
+      "description": "Grande assiette murale ou de présentation peinte à la main par Khadija Gharbi, alliant rosaces andalouses et arabesques tunisiennes.",
+      "materials": [
+        "Faïence de Nabeul",
+        "Émail vitrifié"
+      ],
+      "dimensions": "Diamètre 32 cm",
+      "origin": "Nabeul, Tunisie",
+      "images": [
+        "/src/assets/images/banner_artisan_potter_1796151329976.jpg",
+        "/src/assets/images/hero_tunisian_artisan_1796151327549.jpg"
+      ],
+      "artisanId": "art-1",
+      "artisanName": "Atelier Poterie Nabeul",
+      "featured": false,
+      "approved": true,
+      "createdAt": "2026-11-04T10:00:00.000Z",
+      "reviews": []
+    },
+    {
+      "id": "prod-8",
+      "name": "Grand Kilim Mergoum Royal",
+      "slug": "grand-kilim-mergoum-royal",
+      "category": "Tapis",
+      "categorySlug": "tapis",
+      "price": 240,
+      "originalPrice": 280,
+      "stock": 4,
+      "rating": 5,
+      "reviewCount": 41,
+      "description": "Pièce d’exception tissée durant quatre semaines par les tisserandes de Kairouan. Motifs géométriques bordeaux profonds et bordures ivoire.",
+      "materials": [
+        "100% Pure laine vierge"
+      ],
+      "dimensions": "220 cm × 150 cm",
+      "origin": "Kairouan, Tunisie",
+      "images": [
+        "/src/assets/images/product_berber_rug_1796151329269.jpg"
+      ],
+      "artisanId": "art-2",
+      "artisanName": "Tissage Berbère Kairouan",
+      "featured": false,
+      "isPromo": true,
+      "approved": true,
+      "createdAt": "2026-11-07T10:00:00.000Z",
+      "reviews": []
+    },
+    {
+      "id": "prod-9",
+      "name": "Couffa plage cuir camel",
+      "slug": "couffa-plage-cuir-camel",
+      "category": "Accessoires",
+      "categorySlug": "accessoires",
+      "price": 48,
+      "stock": 19,
+      "rating": 4.6,
+      "reviewCount": 62,
+      "description": "Cabas spacieux en palmier tressé fin avec poignées en cuir sellier camel et fermeture intérieure en lin naturel.",
+      "materials": [
+        "Palmier tressé",
+        "Cuir pleine fleur",
+        "Doublure lin"
+      ],
+      "dimensions": "48 cm × 34 cm × 22 cm",
+      "origin": "Djerba, Tunisie",
+      "images": [
+        "/src/assets/images/product_woven_basket_1796151328616.jpg"
+      ],
+      "artisanId": "art-3",
+      "artisanName": "Vannerie & Couffa Djerba",
+      "featured": false,
+      "approved": true,
+      "createdAt": "2026-11-10T10:00:00.000Z",
+      "reviews": []
+    },
+    {
+      "id": "prod-10",
+      "name": "Parure Khamsa filigranée",
+      "slug": "parure-khamsa-filigranee",
+      "category": "Bijoux",
+      "categorySlug": "bijoux",
+      "price": 135,
+      "stock": 5,
+      "rating": 4.9,
+      "reviewCount": 39,
+      "description": "Ensemble pendentif et boucles d’oreilles en argent massif ciselé à la main dans les ateliers historiques du Souk El Berka.",
+      "materials": [
+        "Argent 925",
+        "Chaîne incluse 45 cm"
+      ],
+      "dimensions": "Pendentif 3,2 cm",
+      "origin": "Tunis, Tunisie",
+      "images": [
+        "/src/assets/images/product_silver_jewelry_1796151329593.jpg"
+      ],
+      "artisanId": "art-4",
+      "artisanName": "Orfèvrerie El Berka",
+      "featured": false,
+      "approved": true,
+      "createdAt": "2026-11-12T10:00:00.000Z",
+      "reviews": []
+    },
+    {
+      "id": "prod-11",
+      "name": "Ensemble table Médina",
+      "slug": "ensemble-table-medina",
+      "category": "Décoration",
+      "categorySlug": "decoration",
+      "price": 110,
+      "stock": 8,
+      "rating": 4.8,
+      "reviewCount": 47,
+      "description": "Coffret décoratif réunissant un vase émaillé, une assiette de présentation et un vide-poche assortis pour sublimer votre intérieur.",
+      "materials": [
+        "Céramique de Nabeul",
+        "Émail bleu nuit"
+      ],
+      "dimensions": "3 pièces assorties",
+      "origin": "Nabeul, Tunisie",
+      "images": [
+        "/src/assets/images/hero_tunisian_artisan_1796151327549.jpg",
+        "/src/assets/images/product_blue_vase_1796151328222.jpg"
+      ],
+      "artisanId": "art-1",
+      "artisanName": "Atelier Poterie Nabeul",
+      "featured": false,
+      "approved": true,
+      "createdAt": "2026-11-14T10:00:00.000Z",
+      "reviews": []
+    },
+    {
+      "id": "prod-12",
+      "name": "Pot terre cuite Sejnane",
+      "slug": "pot-terre-cuite-sejnane",
+      "category": "Poterie",
+      "categorySlug": "poterie",
+      "price": 70,
+      "stock": 10,
+      "rating": 4.7,
+      "reviewCount": 53,
+      "description": "Poterie modelée à la main sans tour selon le savoir-faire inscrit au patrimoine immatériel de l’UNESCO, cuite au feu de bois.",
+      "materials": [
+        "Argile brute de Sejnane",
+        "Engobe naturel"
+      ],
+      "dimensions": "Hauteur 26 cm · Diamètre 20 cm",
+      "origin": "Sejnane / Nabeul",
+      "images": [
+        "/src/assets/images/banner_artisan_potter_1796151329976.jpg"
+      ],
+      "artisanId": "art-1",
+      "artisanName": "Atelier Poterie Nabeul",
+      "featured": false,
+      "approved": true,
+      "createdAt": "2026-11-16T10:00:00.000Z",
+      "reviews": []
+    }
+  ],
+  "orders": [
+    {
+      "id": "ord-5e533c51",
+      "orderNumber": "ORD-2026-4572",
+      "customerName": "Abdelmajid Medini",
+      "customerEmail": "client@artisan.tn",
+      "items": [
+        {
+          "productId": "prod-1",
+          "name": "Vase berbère bleu",
+          "price": 65,
+          "quantity": 1,
+          "image": "/src/assets/images/product_blue_vase_1796151328222.jpg",
+          "artisanId": "art-1",
+          "artisanName": "Atelier Poterie Nabeul",
+          "category": "Poterie"
+        },
+        {
+          "productId": "prod-2",
+          "name": "Panier traditionnel Couffa",
+          "price": 35,
+          "quantity": 1,
+          "image": "/src/assets/images/product_woven_basket_1796151328616.jpg",
+          "artisanId": "art-3",
+          "artisanName": "Vannerie & Couffa Djerba",
+          "category": "Accessoires"
+        }
+      ],
+      "subtotal": 100,
+      "shippingFee": 8,
+      "total": 108,
+      "commissionRate": 12,
+      "commissionAmount": 12,
+      "deliveryMethod": "home",
+      "paymentMethod": "cod",
+      "shippingAddress": {
+        "fullName": "Abdelmajid Medini",
+        "phone": "+216 98 765 432",
+        "address": "Av. Habib Bourguiba, Tunis",
+        "city": "Tunis",
+        "postalCode": "1000"
+      },
+      "status": "En préparation",
+      "createdAt": "2026-12-02T08:48:54.645Z"
+    },
+    {
+      "id": "ord-95e2f39b",
+      "orderNumber": "ORD-2026-1548",
+      "customerName": "Abdelmajid Medini",
+      "customerEmail": "client@artisan.tn",
+      "items": [
+        {
+          "productId": "prod-1",
+          "name": "Vase berbère bleu",
+          "price": 65,
+          "quantity": 1,
+          "image": "/src/assets/images/product_blue_vase_1796151328222.jpg",
+          "artisanId": "art-1",
+          "artisanName": "Atelier Poterie Nabeul",
+          "category": "Poterie"
+        },
+        {
+          "productId": "prod-2",
+          "name": "Panier traditionnel Couffa",
+          "price": 35,
+          "quantity": 1,
+          "image": "/src/assets/images/product_woven_basket_1796151328616.jpg",
+          "artisanId": "art-3",
+          "artisanName": "Vannerie & Couffa Djerba",
+          "category": "Accessoires"
+        }
+      ],
+      "subtotal": 100,
+      "shippingFee": 8,
+      "total": 108,
+      "commissionRate": 12,
+      "commissionAmount": 12,
+      "deliveryMethod": "home",
+      "paymentMethod": "cod",
+      "shippingAddress": {
+        "fullName": "Abdelmajid Medini",
+        "phone": "+216 98 765 432",
+        "address": "Av. Habib Bourguiba, Tunis",
+        "city": "Tunis",
+        "postalCode": "1000"
+      },
+      "status": "En préparation",
+      "createdAt": "2026-12-02T08:38:55.801Z"
+    },
+    {
+      "id": "ord-ecd15da1",
+      "orderNumber": "ORD-2026-5992",
+      "customerName": "Abdelmajid Medini",
+      "customerEmail": "client@artisan.tn",
+      "items": [
+        {
+          "productId": "prod-12",
+          "name": "Pot terre cuite Sejnane",
+          "price": 70,
+          "quantity": 1,
+          "image": "/src/assets/images/banner_artisan_potter_1796151329976.jpg",
+          "artisanId": "art-1",
+          "artisanName": "Atelier Poterie Nabeul",
+          "category": "Poterie"
+        }
+      ],
+      "subtotal": 70,
+      "shippingFee": 8,
+      "total": 78,
+      "commissionRate": 12,
+      "commissionAmount": 8.4,
+      "deliveryMethod": "home",
+      "paymentMethod": "cod",
+      "shippingAddress": {
+        "fullName": "Abdelmajid Medini",
+        "phone": "+216 98 765 432",
+        "address": "Av. Habib Bourguiba, Tunis",
+        "city": "Tunis",
+        "postalCode": "1000"
+      },
+      "status": "En préparation",
+      "createdAt": "2026-12-02T08:35:45.393Z"
+    },
+    {
+      "id": "ord-dbb781fb",
+      "orderNumber": "ORD-2026-4298",
+      "customerName": "houssem medini",
+      "customerEmail": "client@artisan.tn",
+      "items": [
+        {
+          "productId": "prod-1",
+          "name": "Vase berbère bleu",
+          "price": 65,
+          "quantity": 1,
+          "image": "/src/assets/images/product_blue_vase_1796151328222.jpg",
+          "artisanId": "art-1",
+          "artisanName": "Atelier Poterie Nabeul",
+          "category": "Poterie"
+        },
+        {
+          "productId": "prod-2",
+          "name": "Panier traditionnel Couffa",
+          "price": 35,
+          "quantity": 1,
+          "image": "/src/assets/images/product_woven_basket_1796151328616.jpg",
+          "artisanId": "art-3",
+          "artisanName": "Vannerie & Couffa Djerba",
+          "category": "Accessoires"
+        }
+      ],
+      "subtotal": 100,
+      "shippingFee": 8,
+      "total": 108,
+      "commissionRate": 12,
+      "commissionAmount": 12,
+      "deliveryMethod": "home",
+      "paymentMethod": "card",
+      "shippingAddress": {
+        "fullName": "houssem medini",
+        "phone": "+216 98 765 432",
+        "address": "Av. Habib Bourguiba, Tunis",
+        "city": "Tunis",
+        "postalCode": "1000"
+      },
+      "status": "En préparation",
+      "createdAt": "2026-12-02T08:34:55.857Z"
+    },
+    {
+      "id": "ord-1",
+      "orderNumber": "ORD-2026-1115",
+      "userId": "usr-cust-1",
+      "customerName": "Abdelmajid Medini",
+      "customerEmail": "client@artisan.tn",
+      "items": [
+        {
+          "productId": "prod-1",
+          "name": "Vase berbère bleu",
+          "price": 65,
+          "quantity": 1,
+          "image": "/src/assets/images/product_blue_vase_1796151328222.jpg",
+          "artisanId": "art-1",
+          "artisanName": "Atelier Poterie Nabeul",
+          "category": "Poterie"
+        },
+        {
+          "productId": "prod-2",
+          "name": "Panier traditionnel Couffa",
+          "price": 35,
+          "quantity": 1,
+          "image": "/src/assets/images/product_woven_basket_1796151328616.jpg",
+          "artisanId": "art-3",
+          "artisanName": "Vannerie & Couffa Djerba",
+          "category": "Accessoires"
+        }
+      ],
+      "subtotal": 100,
+      "shippingFee": 8,
+      "total": 108,
+      "commissionRate": 12,
+      "commissionAmount": 12,
+      "deliveryMethod": "home",
+      "paymentMethod": "cod",
+      "shippingAddress": {
+        "fullName": "Abdelmajid Medini",
+        "phone": "+216 98 765 432",
+        "address": "Av. Habib Bourguiba, Imm. Jasmine",
+        "city": "Tunis",
+        "postalCode": "1000"
+      },
+      "status": "En préparation",
+      "createdAt": "2026-11-15T14:30:00.000Z"
+    },
+    {
+      "id": "ord-2",
+      "orderNumber": "ORD-2026-1101",
+      "userId": "usr-cust-1",
+      "customerName": "Abdelmajid Medini",
+      "customerEmail": "client@artisan.tn",
+      "items": [
+        {
+          "productId": "prod-4",
+          "name": "Boucles d'oreilles artisanales",
+          "price": 65,
+          "quantity": 1,
+          "image": "/src/assets/images/product_silver_jewelry_1796151329593.jpg",
+          "artisanId": "art-4",
+          "artisanName": "Orfèvrerie El Berka",
+          "category": "Bijoux"
+        }
+      ],
+      "subtotal": 65,
+      "shippingFee": 8,
+      "total": 73,
+      "commissionRate": 15,
+      "commissionAmount": 9.75,
+      "deliveryMethod": "home",
+      "paymentMethod": "card",
+      "shippingAddress": {
+        "fullName": "Abdelmajid Medini",
+        "phone": "+216 98 765 432",
+        "address": "Av. Habib Bourguiba, Imm. Jasmine",
+        "city": "Tunis",
+        "postalCode": "1000"
+      },
+      "status": "Livrée",
+      "createdAt": "2026-11-01T11:15:00.000Z"
+    },
+    {
+      "id": "ord-3",
+      "orderNumber": "ORD-2026-1089",
+      "userId": "usr-cust-2",
+      "customerName": "Salma Ben Ammar",
+      "customerEmail": "salma.ammar@gmail.com",
+      "items": [
+        {
+          "productId": "prod-3",
+          "name": "Tapis berbère tunisien",
+          "price": 120,
+          "quantity": 1,
+          "image": "/src/assets/images/product_berber_rug_1796151329269.jpg",
+          "artisanId": "art-2",
+          "artisanName": "Tissage Berbère Kairouan",
+          "category": "Tapis"
+        }
+      ],
+      "subtotal": 120,
+      "shippingFee": 8,
+      "total": 128,
+      "commissionRate": 12,
+      "commissionAmount": 14.4,
+      "deliveryMethod": "home",
+      "paymentMethod": "edinar",
+      "shippingAddress": {
+        "fullName": "Salma Ben Ammar",
+        "phone": "+216 54 321 987",
+        "address": "Rue de la Kasbah, 14",
+        "city": "Sousse",
+        "postalCode": "4000"
+      },
+      "status": "Livrée",
+      "createdAt": "2026-10-22T16:45:00.000Z"
+    },
+    {
+      "id": "ord-4",
+      "orderNumber": "ORD-2026-1064",
+      "userId": "usr-cust-3",
+      "customerName": "Yassine Trabelsi",
+      "customerEmail": "yassine.trabelsi@gmail.com",
+      "items": [
+        {
+          "productId": "prod-7",
+          "name": "Assiette décorative Nabeul",
+          "price": 55,
+          "quantity": 2,
+          "image": "/src/assets/images/banner_artisan_potter_1796151329976.jpg",
+          "artisanId": "art-1",
+          "artisanName": "Atelier Poterie Nabeul",
+          "category": "Céramique"
+        },
+        {
+          "productId": "prod-5",
+          "name": "Bol en céramique décoré",
+          "price": 40,
+          "quantity": 2,
+          "image": "/src/assets/images/product_blue_vase_1796151328222.jpg",
+          "artisanId": "art-1",
+          "artisanName": "Atelier Poterie Nabeul",
+          "category": "Céramique"
+        }
+      ],
+      "subtotal": 190,
+      "shippingFee": 0,
+      "total": 190,
+      "commissionRate": 12,
+      "commissionAmount": 22.8,
+      "deliveryMethod": "pickup",
+      "paymentMethod": "card",
+      "shippingAddress": {
+        "fullName": "Yassine Trabelsi",
+        "phone": "+216 22 441 889",
+        "address": "Avenue Majida Boulila",
+        "city": "Sfax",
+        "postalCode": "3000"
+      },
+      "status": "Livrée",
+      "createdAt": "2026-09-28T09:10:00.000Z"
+    },
+    {
+      "id": "ord-5",
+      "orderNumber": "ORD-2026-1041",
+      "userId": "usr-cust-2",
+      "customerName": "Salma Ben Ammar",
+      "customerEmail": "salma.ammar@gmail.com",
+      "items": [
+        {
+          "productId": "prod-11",
+          "name": "Ensemble table Médina",
+          "price": 110,
+          "quantity": 2,
+          "image": "/src/assets/images/hero_tunisian_artisan_1796151327549.jpg",
+          "artisanId": "art-1",
+          "artisanName": "Atelier Poterie Nabeul",
+          "category": "Décoration"
+        }
+      ],
+      "subtotal": 220,
+      "shippingFee": 8,
+      "total": 228,
+      "commissionRate": 12,
+      "commissionAmount": 26.4,
+      "deliveryMethod": "home",
+      "paymentMethod": "cod",
+      "shippingAddress": {
+        "fullName": "Salma Ben Ammar",
+        "phone": "+216 54 321 987",
+        "address": "Rue de la Kasbah, 14",
+        "city": "Sousse",
+        "postalCode": "4000"
+      },
+      "status": "Livrée",
+      "createdAt": "2026-08-17T13:05:00.000Z"
+    },
+    {
+      "id": "ord-6",
+      "orderNumber": "ORD-2026-1122",
+      "userId": "usr-cust-3",
+      "customerName": "Yassine Trabelsi",
+      "customerEmail": "yassine.trabelsi@gmail.com",
+      "items": [
+        {
+          "productId": "prod-12",
+          "name": "Pot terre cuite Sejnane",
+          "price": 70,
+          "quantity": 2,
+          "image": "/src/assets/images/banner_artisan_potter_1796151329976.jpg",
+          "artisanId": "art-1",
+          "artisanName": "Atelier Poterie Nabeul",
+          "category": "Poterie"
+        }
+      ],
+      "subtotal": 140,
+      "shippingFee": 8,
+      "total": 148,
+      "commissionRate": 12,
+      "commissionAmount": 16.8,
+      "deliveryMethod": "home",
+      "paymentMethod": "card",
+      "shippingAddress": {
+        "fullName": "Yassine Trabelsi",
+        "phone": "+216 22 441 889",
+        "address": "Avenue Majida Boulila",
+        "city": "Sfax",
+        "postalCode": "3000"
+      },
+      "status": "Expédiée",
+      "createdAt": "2026-11-26T15:00:00.000Z"
+    }
+  ],
+  "commissions": [
+    {
+      "id": "com-global",
+      "scope": "global",
+      "targetName": "Commission plateforme par défaut",
+      "rate": 12,
+      "updatedAt": "2026-11-01T10:00:00.000Z"
+    },
+    {
+      "id": "com-cat-1",
+      "scope": "category",
+      "targetName": "Poterie",
+      "rate": 12,
+      "updatedAt": "2026-11-01T10:00:00.000Z"
+    },
+    {
+      "id": "com-cat-2",
+      "scope": "category",
+      "targetName": "Bijoux",
+      "rate": 15,
+      "updatedAt": "2026-11-01T10:00:00.000Z"
+    },
+    {
+      "id": "com-cat-3",
+      "scope": "category",
+      "targetName": "Tapis",
+      "rate": 10,
+      "updatedAt": "2026-11-01T10:00:00.000Z"
+    },
+    {
+      "id": "com-cat-4",
+      "scope": "category",
+      "targetName": "Céramique",
+      "rate": 12,
+      "updatedAt": "2026-11-01T10:00:00.000Z"
+    }
+  ],
+  "newsletter": [
+    {
+      "email": "client@artisan.tn",
+      "createdAt": "2026-10-01T10:00:00.000Z"
+    }
+  ],
+  "contactMessages": []
+}
