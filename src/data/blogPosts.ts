@@ -151,7 +151,7 @@ export const BLOG_POSTS: BlogPost[] = [
   },
   {
     slug: 'bijoux-argent-djerba-patrimoine-tunisien',
-    image: '/src/assets/images/product_silver_earrings_1796151329349.jpg',
+    image: '/src/assets/images/product_silver_jewelry_1796151329593.jpg',
     imageAlt: {
       fr: 'Boucles d’oreilles artisanales en argent 925 ciselé de Djerba',
       ar: 'أقراط فضية تقليدية منقوشة يدوياً من جربة',
@@ -216,7 +216,7 @@ export const BLOG_POSTS: BlogPost[] = [
   },
   {
     slug: 'vannerie-palmier-gabes-ecologie-artisanat',
-    image: '/src/assets/images/product_palm_basket_1796151329688.jpg',
+    image: '/src/assets/images/product_woven_basket_1796151328616.jpg',
     imageAlt: {
       fr: 'Couffin artisanal tressé en feuilles de palmier naturelles à Gabès',
       ar: 'قفة تقليدية مضفورة من سعف النخيل الطبيعي من قابس',
